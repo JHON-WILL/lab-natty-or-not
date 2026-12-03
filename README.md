@@ -35,7 +35,7 @@ O resultado é um e-book de divulgação científica e tecnológica que explora 
 
 O material apresenta conceitos técnicos de forma acessível, exemplos de tecnologias existentes e uma proposta fictícia de androide inteligente, demonstrando o potencial criativo das ferramentas de IA generativa.
 
-**Acesse o e-book:** [Entre Circuitos e Humanidade - PDF]([ebook/Entre_Circuitos_e_Humanidade_FINAL.pdf](https://github.com/JHON-WILL/lab-natty-or-not/blob/main/ebook/Entre_Circuitos_e_Humanidade.pdf))
+**Acesse o e-book:** [Entre Circuitos e Humanidade - PDF](https://github.com/JHON-WILL/lab-natty-or-not/blob/main/ebook/Entre_Circuitos_e_Humanidade.pdf))
 
 ## 💭 Reflexão
 
