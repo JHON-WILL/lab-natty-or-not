@@ -49,9 +49,9 @@ O projeto também permite refletir sobre a diferença entre simular comportament
 
 ## 📚 Referências
 
-- International Federation of Robotics (IFR). Definições e conceitos de robótica: https://ifr.org/standardisation
-- Boston Dynamics. Atlas – Humanoid Robot: https://bostondynamics.com/products/atlas/
-- Toyota Research Institute. AI-Powered Robot and General-Purpose Humanoids: https://pressroom.toyota.com/ai-powered-robot-by-boston-dynamics-and-toyota-research-institute-takes-a-key-step-towards-general-purpose-humanoids/
+- [International Federation of Robotics (IFR). Definições e conceitos de robótica](https://ifr.org/standardisation)
+- [Boston Dynamics. Atlas – Humanoid Robot](https://bostondynamics.com/products/atlas/)
+- [Toyota Research Institute. AI-Powered Robot and General-Purpose Humanoids](https://pressroom.toyota.com/ai-powered-robot-by-boston-dynamics-and-toyota-research-institute-takes-a-key-step-towards-general-purpose-humanoids/)
 
 ---
 
